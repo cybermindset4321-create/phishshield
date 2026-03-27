@@ -1,0 +1,13 @@
+label,subject,body
+Legitimate,Team Lunch Friday,"Hi team, we are meeting in the cafeteria at 1:00 PM this Friday. Please confirm if you are joining."
+Legitimate,Invoice Paid Confirmation,"Hello, your payment for invoice INV-2026-104 has been received. Thank you for your business."
+Legitimate,Password Change Completed,"This is a confirmation that your account password was changed successfully on 2026-03-27 at 09:41."
+Legitimate,Project Status Update,"The sprint demo is moved to Monday 10 AM. Please update your tasks before end of day."
+Legitimate,Security Training Reminder,"Reminder: Complete the annual security awareness module by April 2. Contact IT for support."
+Phishing,Urgent Account Suspension,"Your account will be suspended in 2 hours. Verify immediately at http://secure-verify-account-login.example.com to avoid closure."
+Phishing,Payroll Update Needed,"Dear employee, due to an error in payroll you must re-confirm bank details now. Click here: http://payroll-fix-now.example.net"
+Phishing,Unusual Login Alert,"We detected unusual login activity from a new device. Confirm your password and OTP at http://account-protect-login.example.org"
+Phishing,Package Delivery Failed,"Your package could not be delivered. Open attached form and submit card payment to reschedule delivery."
+Phishing,CEO Immediate Request,"I need you to buy gift cards and send codes in the next 15 minutes. This is confidential and urgent."
+Malicious,Invoice Attachment Enabled Macros,"Please review attached invoice_2026.xlsm and enable content to view protected details."
+Malicious,Security Patch Executable,"Install the critical update from attachment SecurityPatch.exe and restart your machine."

@@ -1,0 +1,53 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PhishShield - Email Threat Scanner</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}" />
+</head>
+<body>
+    <main class="container">
+        <section class="card">
+            <h1>PhishShield</h1>
+            <p class="subtitle">Scan email text for phishing and malicious signals.</p>
+
+            <form method="post" class="scan-form">
+                {% csrf_token %}
+                <label for="{{ form.email_text.id_for_label }}">Email content</label>
+                {{ form.email_text }}
+
+                <div class="actions">
+                    <button type="submit" name="scan_email">Scan Email</button>
+                    <button
+                        type="submit"
+                        name="load_sample"
+                        value="1"
+                        class="secondary"
+                        formmethod="get"
+                        formnovalidate
+                    >
+                        Load Random Test Email
+                    </button>
+                </div>
+            </form>
+        </section>
+
+        {% if result %}
+        <section class="card result-card">
+            <h2>Scan Result: <span class="badge badge-{{ result|lower }}">{{ result }}</span></h2>
+            <p><strong>Risk score:</strong> {{ score }}/100</p>
+            {% if indicators %}
+            <h3>Detected indicators</h3>
+            <ul>
+                {% for indicator in indicators %}
+                <li>{{ indicator }}</li>
+                {% endfor %}
+            </ul>
+            {% endif %}
+        </section>
+        {% endif %}
+    </main>
+</body>
+</html>

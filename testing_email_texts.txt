@@ -1,0 +1,36 @@
+--- LEGITIMATE 1 ---
+Hi support team,
+I cannot access the shared drive folder for Project Delta. Could you grant me read access?
+Thanks.
+
+--- LEGITIMATE 2 ---
+Hello,
+Your appointment is confirmed for Tuesday at 3:30 PM. Please arrive 10 minutes early.
+
+--- LEGITIMATE 3 ---
+Reminder: The monthly engineering all-hands starts at 11:00 AM in meeting room B.
+
+--- PHISHING 1 ---
+Attention user,
+Your mailbox storage is full and your account will be permanently deleted today.
+Confirm credentials now: http://mailbox-recover-now.example.com
+
+--- PHISHING 2 ---
+We noticed suspicious activity on your banking profile.
+Login immediately to avoid lockout: http://secure-bank-alert.example.net
+
+--- PHISHING 3 ---
+Dear employee,
+Payroll verification failed. Re-enter your PIN and account number here:
+http://company-payroll-verify.example.org
+
+--- MALICIOUS 1 ---
+Please open the attachment "contract_review.zip" and run setup.bat to decrypt the documents.
+
+--- MALICIOUS 2 ---
+Your anti-virus license expired. Download and run this urgent cleaner tool immediately:
+http://quick-cleaner-download.example.io/cleaner.exe
+
+--- MALICIOUS 3 ---
+Attached file report_urgent.docm contains the final audit notes.
+Enable macros to display the hidden content.

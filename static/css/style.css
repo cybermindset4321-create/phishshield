@@ -1,0 +1,92 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #0b1220, #172554);
+    color: #111827;
+}
+
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px 30px;
+}
+
+.card {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.2);
+    margin-bottom: 20px;
+}
+
+h1 {
+    margin: 0 0 8px;
+    color: #111827;
+}
+
+.subtitle {
+    margin: 0 0 20px;
+    color: #4b5563;
+}
+
+.scan-form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 700;
+}
+
+.input-area {
+    width: 100%;
+    border: 1px solid #d1d5db;
+    border-radius: 10px;
+    padding: 12px;
+    font-size: 14px;
+    resize: vertical;
+}
+
+.actions {
+    margin-top: 14px;
+    display: flex;
+    gap: 10px;
+}
+
+button {
+    border: none;
+    border-radius: 8px;
+    padding: 10px 14px;
+    background: #1d4ed8;
+    color: #fff;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+button.secondary {
+    background: #334155;
+}
+
+.result-card h2 {
+    margin-top: 0;
+}
+
+.badge {
+    border-radius: 999px;
+    padding: 4px 10px;
+    color: #fff;
+    font-size: 13px;
+}
+
+.badge-legitimate {
+    background: #059669;
+}
+
+.badge-phishing {
+    background: #d97706;
+}
+
+.badge-malicious {
+    background: #dc2626;
+}
